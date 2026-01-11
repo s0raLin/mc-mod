@@ -1,0 +1,6 @@
+{
+  "key.mymod.hello": "Say Hello",
+  "category.mymod.general": "My Mod",
+  "item.mymod.example_item": "Example Item",
+  "block.mymod.example_block": "Example Block"
+}

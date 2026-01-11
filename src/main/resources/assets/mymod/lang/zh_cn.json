@@ -1,0 +1,6 @@
+{
+  "key.mymod.hello": "打招呼",
+  "category.mymod.general": "我的模组",
+  "item.mymod.example_item": "示例物品",
+  "block.mymod.example_block": "示例方块"
+}
